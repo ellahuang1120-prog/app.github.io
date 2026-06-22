@@ -1,0 +1,39 @@
+<<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Redirecting...</title>
+
+  <script>
+    function redirect() {
+
+      var ua = navigator.userAgent || navigator.vendor || window.opera;
+
+      // iOS（iPhone / iPad）
+      if (/iPhone|iPad|iPod/i.test(ua)) {
+        window.location.replace("https://apps.apple.com/us/app/alphamed-health/id6758136792");
+      }
+
+      // Android
+      else if (/Android/i.test(ua)) {
+        window.location.replace("https://play.google.com/store/search?q=alphamed+health&c=apps&utm_source=na_Med");
+      }
+
+      // PC / Mac / 其他设备 → APK
+      else {
+        window.location.replace("https://www.pgyer.com/alphamedhealth-android-5");
+      }
+    }
+
+    // 延迟执行（关键！提高成功率）
+    window.onload = function () {
+      setTimeout(redirect, 300);
+    };
+  </script>
+
+</head>
+
+<body>
+  <p>Redirecting, please wait...</p>
+</body>
+</html>
